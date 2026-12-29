@@ -1,299 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reyansh Pandey | Generative AI Engineer</title>
-  <meta
-    name="description"
-    content="Portfolio of Reyansh Pandey, a Generative AI engineer building conversational systems, automation workflows, and intelligent web experiences."
-  >
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
-    rel="stylesheet"
-  >
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reyansh Pandey | AI Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--mute:#555;--line:#e4e4e8;--blue:#2323d9;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{background:#fff;color:var(--ink);font:17px/1.6 "Geist",system-ui,sans-serif}
+h1,h2,h3{font-family:"Geist",system-ui,sans-serif;line-height:1.05;font-weight:300;letter-spacing:-.03em}
+a{color:inherit}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:#fff;border-bottom:1px solid var(--line);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:14px;padding-bottom:14px}
+nav a{text-decoration:none;font-weight:500;margin-right:16px}nav a:hover{color:var(--blue)}
+#bar{height:2px;background:var(--blue);width:0}
+header{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center;padding:90px 0 70px}
+h1{font-size:clamp(2.8rem,6vw,5rem)}
+header p{font-size:1.15rem;max-width:46ch;margin-top:20px}
+.btn{display:inline-block;margin:24px 12px 0 0;padding:12px 24px;border:1px solid var(--ink);border-radius:99px;text-decoration:none;font-weight:500;transition:.25s}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.frame{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.frame b{display:block;padding:10px 16px;border-bottom:1px solid var(--line);font-weight:400;color:var(--mute);letter-spacing:4px}
+.stage{display:grid;background:#f4f4f5}
+.stage div{grid-area:1/1;padding:60px 28px;min-height:250px;opacity:0;transform:translateY(16px);transition:.7s}
+.stage div.on{opacity:1;transform:none}
+.stage h3{font-size:2.2rem;margin-bottom:12px}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:slide 30s linear infinite;font-weight:300;font-size:1.4rem}
+.marquee:hover div{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:80px 0 0}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:28px}
+h3{font-size:1.7rem;transition:color .25s}
+small{display:block;color:var(--mute);font-size:.95rem;margin-top:6px}
+ul{padding-left:18px}li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.tiles article{background:#f4f4f5;border-radius:12px;padding:28px}
+.tiles article:hover h3{color:var(--blue)}.tiles ul{margin-top:20px}
+details{border-top:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font-size:1.4rem;font-weight:300;display:flex;justify-content:space-between;gap:16px;list-style:none}
+summary::after{content:"+";color:var(--blue);transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details ul{margin-top:14px;animation:drop .4s}@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+dl{display:grid;grid-template-columns:minmax(110px,200px) 1fr;gap:14px 24px}dt{font-weight:500}
+footer{margin:90px 24px 24px;border-radius:12px;padding:60px 0;background:radial-gradient(#c9c9d1 1px,transparent 1px) 0 0/18px 18px}
+.js .rv{opacity:0;transform:translateY(24px);transition:.6s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="hero" id="top">
-      <nav class="nav">
-        <a class="brand" href="#top">Reyansh Pandey</a>
-        <div class="nav-links">
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
+<nav><div class="wrap"><a href="#top">Reyansh Pandey</a><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div><div id="bar"></div></nav>
 
-      <div class="hero-grid">
-        <section class="hero-copy">
-          <p class="eyebrow">Generative AI Engineer • Ghaziabad, India</p>
-          <h1>Building practical AI products that feel useful on day one.</h1>
-          <p class="hero-text">
-            I design conversational assistants, workflow automations, and intelligent web experiences
-            using LLMs, vector search, Python, Java, and modern frontend tools.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">View Projects</a>
-            <a class="button button-secondary" href="./reyansh-pandey-resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
-          </div>
-          <ul class="hero-points">
-            <li>Focused on AI automation, LLM workflows, and real-world deployment</li>
-            <li>B.Tech CSE (AI) at ABES Institute of Technology, 2022-2026</li>
-            <li>AI Intern at TechSaksham, a CSR initiative by Microsoft and SAP</li>
-          </ul>
-        </section>
+<header class="wrap" id="top">
+<div><h1>Reyansh Pandey builds and tests AI systems.</h1>
+<p>AI engineer working on LLM-powered applications, automation tools and AI evaluation.</p>
+<a class="btn" href="#work">View my work</a><a class="btn" href="reyansh-pandey-resume.pdf" target="_blank" rel="noopener">Résumé</a><a class="btn" href="https://github.com/reyansh74" target="_blank" rel="noopener">GitHub</a></div>
+<div class="frame" aria-hidden="true"><b>•••</b><div class="stage">
+<div class="on"><h3>TopperGrade</h3><p>AI-powered answer sheet evaluation</p></div>
+<div><h3>ShoPilot</h3><p>A shopping assistant inside Telegram</p></div>
+<div><h3>Ad Performance Predictor</h3><p>Click-through prediction with a Streamlit dashboard</p></div></div></div>
+</header>
 
-        <aside class="hero-card">
-          <img
-            class="avatar"
-            src="https://avatars.githubusercontent.com/u/191115189?v=4"
-            alt="GitHub avatar of Reyansh Pandey"
-          >
-          <div class="hero-card-body">
-            <p class="card-label">Currently working on</p>
-            <h2>AI-first interfaces and automation systems</h2>
-            <p>
-              From Telegram shopping assistants to voice-based interview simulators, I enjoy building products
-              where AI directly improves the user journey.
-            </p>
-          </div>
-          <div class="stat-grid">
-            <article>
-              <span class="stat-value" id="repo-count">4</span>
-              <span class="stat-label">Public repos</span>
-            </article>
-            <article>
-              <span class="stat-value">2026</span>
-              <span class="stat-label">Graduation</span>
-            </article>
-            <article>
-              <span class="stat-value">7.5</span>
-              <span class="stat-label">CGPA</span>
-            </article>
-          </div>
-        </aside>
-      </div>
-    </header>
+<div class="marquee" aria-hidden="true"><div id="mq">Python · LLMs · RAG · LangChain · FastAPI · Docker · n8n · Gemini · Terminal-Bench · SWE-Bench · </div></div>
 
-    <main>
-      <section class="section intro" id="about">
-        <div class="section-heading">
-          <p class="eyebrow">About</p>
-          <h2>Strong technical grounding with a builder's mindset.</h2>
-        </div>
-        <div class="intro-grid">
-          <p>
-            I am an energetic and innovative engineer with a growing specialization in generative AI,
-            LLM frameworks, vector databases, and cloud-ready application design. I like creating systems
-            that are practical, collaborative, and easy for people to use.
-          </p>
-          <p>
-            My work spans conversational AI, automation workflows, predictive analytics, and interactive
-            product experiences. I care about both the model logic behind the scenes and the clarity of
-            the interface in front of the user.
-          </p>
-        </div>
-      </section>
+<main class="wrap">
+<section id="work"><h2>Selected work</h2>
+<div class="tiles">
+<article class="rv"><h3>TopperGrade</h3><small>AI-powered educational assessment platform. Founder and AI product developer.</small>
+<ul><li>Designed the product architecture, user workflow and teacher dashboard.</li><li>Developing OCR-based answer sheet processing, AI evaluation, automated scoring, emailed results and question paper generation.</li><li>React, Python, FastAPI, OCR, LLMs.</li></ul></article>
+<article class="rv"><h3>ShoPilot</h3><small>Telegram shopping assistant built with n8n and Google Gemini.</small>
+<ul><li>Handles product discovery, cart and checkout end to end.</li><li>Google Sheets inventory, with HTML invoices sent through the Gmail API.</li><li>Automated about 85% of customer interactions, with average responses under 3 seconds.</li></ul></article>
+<article class="rv"><h3>Ad Performance Predictor</h3><small>Machine learning model for ad click-through rates.</small>
+<ul><li>Reached 82% accuracy using engagement metrics.</li><li>Data preprocessing and feature engineering.</li><li>Streamlit dashboard for predictions and targeting insights.</li></ul></article>
+</div>
+</section>
 
-      <section class="section skills">
-        <div class="section-heading">
-          <p class="eyebrow">Skills</p>
-          <h2>Tools and technologies I use to ship ideas.</h2>
-        </div>
-        <div class="chip-groups">
-          <div class="chip-panel">
-            <h3>Languages</h3>
-            <div class="chips">
-              <span>Python</span>
-              <span>Java</span>
-              <span>JavaScript</span>
-              <span>SQL</span>
-            </div>
-          </div>
-          <div class="chip-panel">
-            <h3>AI / ML</h3>
-            <div class="chips">
-              <span>LLM Workflows</span>
-              <span>Vector Embeddings</span>
-              <span>NLP</span>
-              <span>Fine-tuning</span>
-            </div>
-          </div>
-          <div class="chip-panel">
-            <h3>Frameworks & Tools</h3>
-            <div class="chips">
-              <span>LangChain</span>
-              <span>Streamlit</span>
-              <span>FastAPI</span>
-              <span>React</span>
-              <span>Vite</span>
-              <span>n8n</span>
-              <span>GitHub</span>
-              <span>VS Code</span>
-            </div>
-          </div>
-          <div class="chip-panel">
-            <h3>Databases & Platforms</h3>
-            <div class="chips">
-              <span>MySQL</span>
-              <span>Google Sheets</span>
-              <span>Telegram Bot API</span>
-              <span>Gmail API</span>
-            </div>
-          </div>
-        </div>
-      </section>
+<section id="experience"><h2>Experience</h2>
+<details open><summary>Snorkel AI</summary><small>Project Sentinel</small><ul><li>Created benchmark tasks for SWE-Bench and Terminal-Bench 2.0, 2.1 and 4.</li><li>100+ tasks accepted.</li></ul></details>
+<details open><summary>Caudal AI</summary><small>AI Systems Evaluation Intern, remote<br>Aug 2026 to present</small><ul><li>Create and validate Terminal-Bench and SWE-Bench aligned tasks with Docker environments and test harnesses.</li><li>Evaluate LLM and agent outputs against structured rubrics and identify failure modes.</li><li>Manage interns and explain the task workflow to them.</li><li>Design workflows for creating and reviewing benchmark tasks.</li><li>Research benchmarks and design hard tasks that stump models, exposing where their reasoning fails.</li><li>Work on RLHF tasks, giving human feedback on model responses.</li><li>Write documentation and analytical reviews for quality standards.</li></ul></details>
+<details><summary>TechSaksham</summary><small>AI Intern, Microsoft and SAP CSR initiative<br>Nov 2024 to Jan 2025</small><ul><li>Built an attendance system using Python and facial recognition.</li><li>Tested, optimised and deployed it with mentors.</li></ul></details>
+<details><summary>Education</summary><small>Aug 2022 to March 2026</small><p>B.Tech in Computer Science (AI), Dr. A.P.J. Abdul Kalam Technical University. CGPA 7.7/10.</p></details>
+</section>
 
-      <section class="section featured">
-        <div class="section-heading">
-          <p class="eyebrow">Featured Work</p>
-          <h2>Selected projects that show how I think and build.</h2>
-        </div>
-        <div class="featured-grid">
-          <article class="feature-card">
-            <p class="feature-tag">Featured Project</p>
-            <h3>ShoPilot</h3>
-            <p>
-              AI-powered Telegram shopping assistant using n8n, Google Gemini, Google Sheets, and Gmail
-              automation to streamline browsing, ordering, inventory checks, and confirmations.
-            </p>
-            <ul>
-              <li>Automated around 85% of customer interactions for a smoother buying journey</li>
-              <li>Connected inventory, ordering, and email confirmations in one assistant flow</li>
-              <li>Designed for 24/7 support with practical e-commerce automation</li>
-            </ul>
-            <a href="https://github.com/reyansh74/ShoPilot-smart-ai-ecommerce-bot" target="_blank" rel="noreferrer">Open repository</a>
-          </article>
+<section id="skills" class="rv"><h2>Skills</h2>
+<dl><dt>AI and LLM</dt><dd>LLMs, prompt engineering, RAG, vector embeddings, NLP, machine learning, LLM and coding-agent evaluation, RLHF, benchmark research, adversarial task design</dd>
+<dt>Tools</dt><dd>OpenAI API, Claude, Google Gemini, Cursor, LangChain, n8n</dd>
+<dt>Languages</dt><dd>Python, Java, SQL</dd>
+<dt>Backend and dev</dt><dd>FastAPI, REST APIs, FAISS, MySQL, Docker, Linux, Git, Jupyter, Streamlit</dd>
+<dt>Certifications</dt><dd>Oracle Cloud Infrastructure 2025 Generative AI Professional, Core Java (Soft Pro), Communication Skills (TCS iON)</dd></dl>
+</section>
+</main>
 
-          <article class="feature-card">
-            <p class="feature-tag">Featured Project</p>
-            <h3>Interview Simulator</h3>
-            <p>
-              Voice-driven mock interview platform with a React frontend, FastAPI backend, Gemini-powered
-              interview logic, resume upload support, and post-interview performance reports.
-            </p>
-            <ul>
-              <li>Supports multiple job roles and interviewer styles</li>
-              <li>Includes real-time voice interaction and talking interviewer video flow</li>
-              <li>Generates a scorecard with strengths, gaps, and next-step recommendations</li>
-            </ul>
-            <a href="https://github.com/reyansh74/Interview-Simulator" target="_blank" rel="noreferrer">Open repository</a>
-          </article>
+<footer id="contact"><div class="wrap"><h2>Let’s work together</h2>
+<p>I’m looking for AI and software developer roles.</p>
+<a class="btn" href="mailto:reyanshpandey7004@gmail.com">reyanshpandey7004@gmail.com</a><a class="btn" href="https://linkedin.com/in/reyansh-pandey" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/reyansh74" target="_blank" rel="noopener">GitHub</a>
+</div></footer>
 
-          <article class="feature-card">
-            <p class="feature-tag">Featured Project</p>
-            <h3>Advertisement Performance Predictor</h3>
-            <p>
-              Predictive analytics project focused on ad effectiveness using engagement metrics, preprocessing,
-              and dashboard-driven interpretation to improve targeting strategy.
-            </p>
-            <ul>
-              <li>Applied analytics to evaluate campaign behavior more clearly</li>
-              <li>Improved interpretation through visual dashboards</li>
-              <li>Built around realistic engagement scenarios and performance signals</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="section projects" id="projects">
-        <div class="section-heading">
-          <p class="eyebrow">GitHub Projects</p>
-          <h2>Live repository feed from GitHub.</h2>
-        </div>
-        <div class="project-toolbar">
-          <p>
-            This section loads directly from
-            <a href="https://github.com/reyansh74" target="_blank" rel="noreferrer">github.com/reyansh74</a>
-            so it stays current as new work is published.
-          </p>
-        </div>
-        <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
-      </section>
-
-      <section class="section timeline" id="experience">
-        <div class="section-heading">
-          <p class="eyebrow">Experience & Education</p>
-          <h2>What I've been learning and shipping.</h2>
-        </div>
-        <div class="timeline-list">
-          <article class="timeline-item">
-            <span class="timeline-date">Nov 2024 - Jan 2025</span>
-            <h3>AI Intern • TechSaksham</h3>
-            <p>CSR initiative by Microsoft and SAP</p>
-            <ul>
-              <li>Developed AI-driven solutions in collaboration with mentors</li>
-              <li>Worked on practical AI/ML concepts and real-world applications</li>
-              <li>Explored innovative use cases with professionals and peers</li>
-            </ul>
-          </article>
-
-          <article class="timeline-item">
-            <span class="timeline-date">2022 - 2026</span>
-            <h3>B.Tech in CSE (Artificial Intelligence)</h3>
-            <p>ABES Institute of Technology, Ghaziabad • CGPA: 7.5/10</p>
-            <ul>
-              <li>Coursework includes Data Structures, DBMS, Software Engineering, Networks, AI, and ML</li>
-              <li>Building a strong foundation in intelligent systems and software development</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="section certifications">
-        <div class="section-heading">
-          <p class="eyebrow">Certifications</p>
-          <h2>Credentials that support my core strengths.</h2>
-        </div>
-        <div class="cert-grid">
-          <article>
-            <h3>Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</h3>
-          </article>
-          <article>
-            <h3>Core Java</h3>
-            <p>Soft Pro (P) Ltd</p>
-          </article>
-          <article>
-            <h3>Communication Skills</h3>
-            <p>TCS iON</p>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer section" id="contact">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's build something meaningful.</h2>
-      </div>
-      <div class="contact-grid">
-        <a href="mailto:reyanshpandey7004@gmail.com">reyanshpandey7004@gmail.com</a>
-        <a href="tel:+917985006438">+91 7985006438</a>
-        <a href="https://github.com/reyansh74" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/reyansh-pandey" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
-    </footer>
-  </div>
-
-  <template id="repo-card-template">
-    <article class="repo-card">
-      <div class="repo-card-head">
-        <p class="repo-type">Repository</p>
-        <span class="repo-language"></span>
-      </div>
-      <h3 class="repo-name"></h3>
-      <p class="repo-description"></p>
-      <div class="repo-meta">
-        <span class="repo-updated"></span>
-      </div>
-      <a class="repo-link" target="_blank" rel="noreferrer">View on GitHub</a>
-    </article>
-  </template>
-
-  <script src="script.js"></script>
+<script>
+var m=document.getElementById('mq');m.textContent+=m.textContent;
+addEventListener('scroll',function(){var h=document.documentElement;document.getElementById('bar').style.width=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100+'%'},{passive:true});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ var sl=document.querySelectorAll('.stage div'),n=0;
+ setInterval(function(){sl[n].classList.remove('on');n=(n+1)%sl.length;sl[n].classList.add('on')},3000);
+ if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})});
+  document.querySelectorAll('.rv').forEach(function(el){o.observe(el)});
+ }
+}
+</script>
 </body>
 </html>
